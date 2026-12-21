@@ -96,16 +96,12 @@ a.link:hover, .home__title-icon, .home__icon-wrapper,
 .sidebar__play-button--active, .catalogue-mode-toggle__option--active {
   color: var(--green);
 }
-.sidebar__menu-item--active::before, .settings__sidebar-button--active::before {
-  content: "";
-  position: absolute;
-  left: 0px;
-  top: 8px;
-  bottom: 8px;
-  width: 3px;
-  border-radius: 2px;
-  background-color: var(--green);
-  z-index: -1;
+.sidebar__menu-item--active, .settings__sidebar-button--active {
+  /* Paint the selection marker inside the row in both native menus. */
+  background-image: linear-gradient(var(--green), var(--green));
+  background-position: left center;
+  background-size: 3px 54%;
+  background-repeat: no-repeat;
 }
 .sidebar__menu-item--active:hover { background-color: #23472b; }
 .sidebar__handle:hover, .profile-content__tab-underline, .notifications__tab-underline,
